@@ -1,0 +1,22 @@
+{
+  "model": "Random Forest",
+  "experience_method": "zero",
+  "use_tuned_params": false,
+  "params": {},
+  "best_grid_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 300
+  },
+  "cv_average_precision_starting": 0.9787,
+  "cv_average_precision_tuned": 0.9824,
+  "validation_scores": {
+    "accuracy": 0.9865,
+    "precision": 0.9802,
+    "recall": 0.8777,
+    "f1": 0.9252,
+    "roc_auc": 0.9964,
+    "average_precision": 0.9787
+  }
+}

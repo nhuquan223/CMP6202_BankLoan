@@ -1,0 +1,56 @@
+
+======================================================================
+1. FINAL MODEL: Random Forest
+======================================================================
+Settings: starting settings (see preprocessing.py)
+Negative Experience handled with method: zero
+Train: (4000, 11) | Test: (1000, 11)
+
+======================================================================
+3. TRAIN vs VALIDATION vs TEST
+======================================================================
+                   train  validation (CV mean)    test
+accuracy             1.0                0.9865  0.9910
+precision            1.0                0.9802  0.9677
+recall               1.0                0.8777  0.9375
+f1                   1.0                0.9252  0.9524
+roc_auc              1.0                0.9964  0.9986
+average_precision    1.0                0.9787  0.9903
+Saved results/final_scores.csv
+
+======================================================================
+4. CLASSIFICATION REPORT (test set)
+======================================================================
+              precision    recall  f1-score   support
+
+ No loan (0)      0.993     0.997     0.995       904
+    Loan (1)      0.968     0.938     0.952        96
+
+    accuracy                          0.991      1000
+   macro avg      0.981     0.967     0.974      1000
+weighted avg      0.991     0.991     0.991      1000
+
+Confusion matrix (rows = actual 0, 1; columns = predicted 0, 1):
+[[901   3]
+ [  6  90]]
+Saved figures/11_confusion_matrix.png
+Saved figures/12_roc_curve.png
+Saved figures/13_precision_recall_curve.png
+
+======================================================================
+5. FEATURE IMPORTANCE
+======================================================================
+Income                0.3331
+CCAvg                 0.1777
+Education_1           0.1186
+Family                0.1064
+CD Account            0.0523
+Education_3           0.0454
+Age                   0.0379
+Experience            0.0373
+Mortgage              0.0369
+Education_2           0.0333
+CreditCard            0.0086
+Online                0.0078
+Securities Account    0.0045
+Saved figures/14_feature_importance.png

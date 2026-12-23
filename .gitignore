@@ -1,0 +1,42 @@
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python environments (create your own with: python3 -m venv .venv)
+.venv/
+venv/
+env/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary and lock files (e.g. Excel or Word "~$..." files when a document is open)
+~$*
+.~lock.*#
+*.tmp
+*.log
+
+# Backups, submission archives and anything from other projects: never part of this repository
+backup*/
+*backup*.tar.gz
+*.zip
+
+# Internal review and verification documents (kept privately, outside the repository)
+*_REVIEW.md
+*_VERIFICATION.md
+*_REVISION_LOG.md
+*_REFINEMENT_LOG.md
+CMP6202_BankLoan_Archive/
+
+# Coursework report: submitted through Moodle and contains the student number
+CMP6202_BankLoan_Report.docx
+CMP6202_BankLoan_Report.pdf

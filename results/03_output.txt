@@ -1,0 +1,113 @@
+~/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+~/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+~/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+~/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+~/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+Training set: (4000, 11) | share of 'yes': 0.096
+
+======================================================================
+A. REFERENCE SET-UP (negative Experience filled with the median)
+======================================================================
+              model     train acc     valid acc     precision        recall            F1       ROC-AUC avg precision
+Logistic Regression 0.959 ± 0.003 0.958 ± 0.009 0.873 ± 0.056  0.656 ± 0.07 0.748 ± 0.058 0.959 ± 0.012 0.841 ± 0.049
+      Decision Tree     1.0 ± 0.0 0.981 ± 0.004 0.924 ± 0.024 0.875 ± 0.033  0.898 ± 0.02 0.934 ± 0.016  0.82 ± 0.033
+                KNN 0.971 ± 0.001 0.961 ± 0.003 0.983 ± 0.016 0.602 ± 0.028 0.746 ± 0.023 0.927 ± 0.011 0.819 ± 0.024
+      Random Forest     1.0 ± 0.0 0.985 ± 0.003 0.978 ± 0.028 0.865 ± 0.041  0.917 ± 0.02 0.996 ± 0.002 0.979 ± 0.008
+
+======================================================================
+B. NEGATIVE EXPERIENCE REPLACED BY 0
+======================================================================
+              model     train acc     valid acc     precision        recall            F1       ROC-AUC avg precision
+Logistic Regression 0.958 ± 0.002 0.957 ± 0.008 0.873 ± 0.056 0.648 ± 0.065 0.742 ± 0.053 0.959 ± 0.013 0.841 ± 0.049
+      Decision Tree     1.0 ± 0.0  0.98 ± 0.004 0.913 ± 0.027  0.87 ± 0.034 0.891 ± 0.022 0.931 ± 0.017 0.807 ± 0.036
+                KNN 0.971 ± 0.001 0.961 ± 0.003  0.987 ± 0.01 0.602 ± 0.029 0.747 ± 0.021 0.927 ± 0.011 0.821 ± 0.022
+      Random Forest     1.0 ± 0.0 0.986 ± 0.005  0.98 ± 0.019 0.878 ± 0.048 0.925 ± 0.027 0.996 ± 0.002 0.979 ± 0.008
+
+Difference in average precision (zero - median):
+  Logistic Regression  +0.0006
+  Decision Tree        -0.0133
+  KNN                  +0.0018
+  Random Forest        -0.0001
+
+Method used from here on: 'zero'
+
+======================================================================
+C. WITHOUT PREPROCESSING (raw columns, only ID and ZIP Code removed)
+======================================================================
+              model     train acc     valid acc     precision        recall            F1       ROC-AUC avg precision
+Logistic Regression 0.952 ± 0.002 0.951 ± 0.008 0.831 ± 0.068  0.62 ± 0.044 0.709 ± 0.045 0.956 ± 0.009 0.808 ± 0.045
+      Decision Tree     1.0 ± 0.0  0.98 ± 0.003 0.913 ± 0.033 0.883 ± 0.021 0.897 ± 0.016  0.937 ± 0.01 0.817 ± 0.029
+                KNN 0.938 ± 0.002 0.909 ± 0.007 0.546 ± 0.057 0.339 ± 0.037  0.417 ± 0.04 0.871 ± 0.018  0.431 ± 0.04
+      Random Forest     1.0 ± 0.0 0.984 ± 0.005 0.972 ± 0.026  0.862 ± 0.05 0.913 ± 0.029 0.996 ± 0.004 0.979 ± 0.009
+
+Average precision: without -> with preprocessing
+  Logistic Regression  0.8077 -> 0.8415
+  Decision Tree        0.8167 -> 0.8070
+  KNN                  0.4312 -> 0.8213
+  Random Forest        0.9794 -> 0.9787
+
+======================================================================
+D. RANDOM FOREST WITHOUT / WITH class_weight="balanced"
+======================================================================
+                   model train acc     valid acc     precision        recall            F1       ROC-AUC avg precision
+           Random Forest 1.0 ± 0.0 0.986 ± 0.005  0.98 ± 0.019 0.878 ± 0.048 0.925 ± 0.027 0.996 ± 0.002 0.979 ± 0.008
+Random Forest (balanced) 1.0 ± 0.0 0.984 ± 0.003 0.964 ± 0.026  0.87 ± 0.039  0.914 ± 0.02 0.996 ± 0.002 0.977 ± 0.008
+
+======================================================================
+E. WITHOUT INCOME AND CCAVG
+======================================================================
+              model     train acc     valid acc     precision        recall            F1       ROC-AUC avg precision
+Logistic Regression 0.918 ± 0.001 0.917 ± 0.005 0.729 ± 0.104 0.221 ± 0.044 0.336 ± 0.055 0.781 ± 0.034 0.424 ± 0.052
+      Decision Tree  0.99 ± 0.001  0.88 ± 0.005 0.372 ± 0.024  0.37 ± 0.052  0.37 ± 0.036 0.659 ± 0.022 0.207 ± 0.022
+                KNN  0.92 ± 0.002 0.904 ± 0.004 0.503 ± 0.112 0.112 ± 0.034 0.182 ± 0.052 0.671 ± 0.057 0.227 ± 0.042
+      Random Forest  0.99 ± 0.001 0.912 ± 0.005 0.578 ± 0.052 0.286 ± 0.063 0.381 ± 0.069  0.782 ± 0.03  0.39 ± 0.064
+
+======================================================================
+F. OVERFITTING CHECK (training folds vs validation fold)
+======================================================================
+              model  train acc  valid acc  train avg precision  valid avg precision  acc gap  avg precision gap
+Logistic Regression     0.9584     0.9570               0.8501               0.8415   0.0014             0.0086
+      Decision Tree     1.0000     0.9795               1.0000               0.8070   0.0205             0.1930
+                KNN     0.9711     0.9610               0.9509               0.8213   0.0101             0.1296
+      Random Forest     1.0000     0.9865               1.0000               0.9787   0.0135             0.0213
+
+Saved results/model_comparison.csv
+Saved figures/08_model_comparison.png
+Saved figures/09_preprocessing_and_features.png
+
+Highest average precision: Random Forest (0.9787)

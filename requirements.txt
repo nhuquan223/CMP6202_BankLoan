@@ -1,0 +1,9 @@
+# Versions used on the author's machine, checked 2026-12-18 (Python 3.9.6)
+pandas==2.3.3
+numpy==2.0.2
+scikit-learn==1.6.1
+matplotlib==3.9.4
+seaborn==0.13.2
+openpyxl==3.1.5
+# only needed to run the notebook
+ipykernel==6.31.0

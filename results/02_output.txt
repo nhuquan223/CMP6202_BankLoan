@@ -1,0 +1,119 @@
+Training set: (4000, 14)
+
+======================================================================
+1. SUMMARY STATISTICS (training set)
+======================================================================
+                     count   mean     std   min   25%   50%    75%    max
+Age                 4000.0  45.43   11.49  23.0  35.0  45.0   55.0   67.0
+Experience          4000.0  20.20   11.50  -3.0  10.0  20.0   30.0   43.0
+Income              4000.0  73.48   46.32   8.0  38.0  63.0   98.0  224.0
+Family              4000.0   2.38    1.15   1.0   1.0   2.0    3.0    4.0
+CCAvg               4000.0   1.92    1.74   0.0   0.7   1.5    2.5   10.0
+Education           4000.0   1.88    0.84   1.0   1.0   2.0    3.0    3.0
+Mortgage            4000.0  55.97  101.05   0.0   0.0   0.0  100.0  635.0
+Personal Loan       4000.0   0.10    0.29   0.0   0.0   0.0    0.0    1.0
+Securities Account  4000.0   0.10    0.31   0.0   0.0   0.0    0.0    1.0
+CD Account          4000.0   0.06    0.24   0.0   0.0   0.0    0.0    1.0
+Online              4000.0   0.60    0.49   0.0   0.0   1.0    1.0    1.0
+CreditCard          4000.0   0.29    0.45   0.0   0.0   0.0    1.0    1.0
+
+======================================================================
+2. TARGET DISTRIBUTION
+======================================================================
+Personal Loan
+0    3616
+1     384
+Name: count, dtype: int64
+Saved figures/01_target_distribution.png
+
+======================================================================
+3. NUMERIC DISTRIBUTIONS
+======================================================================
+Skewness (0 = symmetric, > 1 = long right tail):
+Age          -0.03
+Experience   -0.03
+Income        0.86
+CCAvg         1.62
+Mortgage      2.14
+dtype: float64
+Saved figures/02_numeric_distributions.png
+
+======================================================================
+4. INCOME AND CCAVG BY TARGET
+======================================================================
+Median by target:
+               Income  CCAvg
+Personal Loan               
+0                58.0    1.4
+1               142.0    3.8
+Saved figures/03_income_by_loan.png
+Saved figures/04_ccavg_by_loan.png
+
+======================================================================
+5. ACCEPTANCE RATE BY EDUCATION AND FAMILY
+======================================================================
+Education (1 = Undergrad, 2 = Graduate, 3 = Advanced/Professional):
+           count      mean
+Education                 
+1           1683  0.044563
+2           1108  0.131769
+3           1209  0.134822
+
+Family size:
+        count      mean
+Family                 
+1        1204  0.073920
+2        1032  0.081395
+3         797  0.126725
+4         967  0.113754
+Saved figures/05_loan_rate_by_education_family.png
+
+======================================================================
+6. ACCEPTANCE RATE BY THE 0/1 COLUMNS
+======================================================================
+Acceptance rate (%):
+                    No (0)  Yes (1)
+Securities Account     9.3     12.3
+CD Account             7.1     48.4
+Online                 9.2      9.8
+CreditCard             9.4     10.1
+
+Customers with value 1: {'Securities Account': 416, 'CD Account': 246, 'Online': 2396, 'CreditCard': 1162}
+Saved figures/06_loan_rate_by_accounts.png
+
+======================================================================
+7. CORRELATION
+======================================================================
+Correlation with the target, strongest first:
+Income                0.497
+CCAvg                 0.366
+CD Account            0.337
+Mortgage              0.140
+Education             0.135
+Family                0.063
+ID                   -0.033
+Securities Account    0.031
+Age                  -0.019
+Experience           -0.018
+Online                0.010
+CreditCard            0.010
+ZIP Code             -0.008
+Name: Personal Loan, dtype: float64
+
+Age vs Experience: 0.994
+Income vs CCAvg: 0.642
+Saved figures/07_correlation_heatmap.png
+
+======================================================================
+8. OUTLIERS (IQR RULE) AND INVALID VALUES
+======================================================================
+    column  lower limit  upper limit  outliers  outliers (%)  acceptance rate of outliers (%)
+       Age          5.0         85.0         0           0.0                              NaN
+Experience        -20.0         60.0         0           0.0                              NaN
+    Income        -52.0        188.0        70           1.8                             42.9
+     CCAvg         -2.0          5.2       255           6.4                             39.2
+  Mortgage       -150.0        250.0       233           5.8                             33.0
+(acceptance rate of all customers: 9.6%)
+
+Negative Experience in the training set: 39 rows
+Mortgage = 0 (no mortgage): 2769 rows

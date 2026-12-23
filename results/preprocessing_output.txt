@@ -1,0 +1,41 @@
+Training set from 01_data_understanding.py: (4000, 14)
+
+--- Step 1: target separated, ID and ZIP Code dropped
+X: (4000, 11) | y: (4000,) | columns of X: ['Age', 'Experience', 'Income', 'Family', 'CCAvg', 'Education', 'Mortgage', 'Securities Account', 'CD Account', 'Online', 'CreditCard']
+
+--- Step 2: negative Experience
+Rows with negative Experience: 39 | their Age: 23 to 29
+     Age  Experience before  after 'zero'  after 'median'
+6     29                 -1             0            21.0
+88    25                 -1             0            21.0
+273   23                 -1             0            21.0
+357   25                 -1             0            21.0
+449   24                 -1             0            21.0
+567   23                 -1             0            21.0
+590   25                 -1             0            21.0
+890   25                 -1             0            21.0
+Values changed: 39 | rows: 4000 | columns: 11
+Age - Experience for all other customers: from 24 to 30
+Age - Experience after 'zero':  from 23 to 29
+Age - Experience after 'median': from 2.0 to 8.0
+
+--- Step 3: scaling and encoding (method 'zero')
+Here the preprocessor is fitted on the whole training set only to show the result;
+in cross-validation it is fitted again on the training folds of each split.
+Before: (4000, 11) | after: (4000, 13)
+Columns after: ['Age', 'Experience', 'Income', 'Family', 'CCAvg', 'Mortgage', 'Education_1', 'Education_2', 'Education_3', 'Securities Account', 'CD Account', 'Online', 'CreditCard']
+     Age  Experience  Income  Family  CCAvg  Mortgage  Education_1  Education_2  Education_3  Securities Account  CD Account  Online  CreditCard
+0  1.268       1.376   0.335  -0.332  0.505    -0.554          1.0          0.0          0.0                 0.0         0.0     1.0         0.0
+1 -0.124      -0.106  -0.939  -1.202 -0.818    -0.554          0.0          0.0          1.0                 0.0         0.0     1.0         0.0
+2 -1.691      -1.762  -1.176  -1.202 -1.048     0.644          0.0          1.0          0.0                 0.0         0.0     1.0         0.0
+3 -0.995      -0.977  -0.701  -0.332 -1.048     1.039          1.0          0.0          0.0                 0.0         0.0     1.0         1.0
+4  0.920       1.028  -0.485   1.408 -0.243    -0.554          1.0          0.0          0.0                 0.0         0.0     0.0         0.0
+
+Means learnt by StandardScaler: {'Age': 45.43, 'Experience': 20.21, 'Income': 73.48, 'Family': 2.38, 'CCAvg': 1.92, 'Mortgage': 55.97}
+Standard deviations learnt:    {'Age': 11.49, 'Experience': 11.47, 'Income': 46.32, 'Family': 1.15, 'CCAvg': 1.74, 'Mortgage': 101.04}
+After scaling, mean: {'Age': 0.0, 'Experience': 0.0, 'Income': 0.0, 'Family': 0.0, 'CCAvg': 0.0, 'Mortgage': -0.0}
+After scaling, std:  {'Age': 1.0, 'Experience': 1.0, 'Income': 1.0, 'Family': 1.0, 'CCAvg': 1.0, 'Mortgage': 1.0}
+Education before: {1: 1683, 2: 1108, 3: 1209}
+Education after (number of 1s): {'Education_1': 1683.0, 'Education_2': 1108.0, 'Education_3': 1209.0}
+Binary columns unchanged: True
+Missing values after preprocessing: 0
