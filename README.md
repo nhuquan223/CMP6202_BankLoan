@@ -560,15 +560,13 @@ Matplotlib (Hunter, 2007) and seaborn (Waskom, 2021). The Random Forest follows 
 
 ## Use of generative AI
 - **Which:** Claude (Anthropic), used through Claude Code, and ChatGPT (OpenAI).
-- **What (Claude):** drafting the Python scripts, the notebook structure and this README; running checks on the data and
-  code (reproducibility, comparison of results before and after simplifying the code); running the final
-  evaluation; drafting the explanations and the conclusion in the notebook; reviewing and correcting the code and the text.
-- **What (ChatGPT):** the reproduction check on Linux described in *Reproducing the results*.
-- **Where:** every script starts with a comment saying that parts of it were drafted with Claude; in the notebook this is
-  stated in Section 1.3.
+- **What and where:** Claude drafted parts of every Python script, including the EDA script 02_eda.py, the structure
+  and explanatory text of the notebook, and this README. Each script opens with a comment that says so. Claude also
+  ran reproducibility checks and the final evaluation script. ChatGPT was used to check the grammar of the report.
 - **Why:** I could not yet fully understand how to write all the data processing code in this project, so I used AI
-  to help me finish it and to avoid errors.
+  to help me finish it and to avoid errors. I also used AI to check the grammar of the report, because I was not sure
+  that my grammar was accurate enough.
 - **How it was checked:** Claude helped me with the code, including the EDA code in 02_eda.py (summary statistics and
   charts). I read each script carefully and checked each input, output, table and chart, to make sure the results
-  were correct.
+  were correct. Claude also checked the grammar of the report.
 - **Statement:** I confirm that this is my own work.
