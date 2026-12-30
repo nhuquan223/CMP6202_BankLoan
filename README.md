@@ -563,6 +563,7 @@ Matplotlib (Hunter, 2007) and seaborn (Waskom, 2021). The Random Forest follows 
 - **What and where:** Claude drafted parts of every Python script, including the EDA script 02_eda.py, the structure
   and explanatory text of the notebook, and this README. Each script opens with a comment that says so. Claude also
   ran reproducibility checks and the final evaluation script. ChatGPT was used to check the grammar of the report.
+  ChatGPT was also used for a reproduction check on Linux, which is described in *Reproducing the results*.
 - **Why:** I could not yet fully understand how to write all the data processing code in this project, so I used AI
   to help me finish it and to avoid errors. I also used AI to check the grammar of the report, because I was not sure
   that my grammar was accurate enough.
