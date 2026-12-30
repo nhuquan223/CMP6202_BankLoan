@@ -569,5 +569,6 @@ Matplotlib (Hunter, 2007) and seaborn (Waskom, 2021). The Random Forest follows 
   that my grammar was accurate enough.
 - **How it was checked:** Claude helped me with the code, including the EDA code in 02_eda.py (summary statistics and
   charts). I read each script carefully and checked each input, output, table and chart, to make sure the results
-  were correct. Claude also checked the grammar of the report.
+  were correct. ChatGPT helped me check the grammar of the report after I had finished it, to see if there were any
+  grammar errors.
 - **Statement:** I confirm that this is my own work.
