@@ -171,7 +171,7 @@ Notebook or JupyterLab.
 | Environment installation | **Verified.** In a new virtual environment, `pip install -r requirements.txt` installed every pinned version from PyPI wheels; `pip check` found no conflicts, and all packages and the notebook's `IPython.display` imports loaded |
 | Dataset loading | **Verified.** pandas with openpyxl read sheet `Data` of the Excel file: 5,000 rows × 14 columns, with the expected column names and the `Personal Loan` target |
 | Source code | **Inspected.** All scripts and notebook code cells were syntax-checked and their imports resolved, without running them |
-| Full experimental reproduction | **Not performed in this check.** The saved results come from the original runs of the scripts |
+| Full experimental reproduction | **Verified on 30 December 2026** (same Mac, new virtual environment with the pinned versions). All six scripts ran without errors in the order of Workflow B. Their printed output was the same as the saved `results/*_output.txt` files, except for the folder of the Python packages in the warning text. `train.csv`, `test.csv`, `model_comparison.csv`, `best_params.json`, `final_scores.csv` and `figures/11`–`14` were the same byte for byte. `figures/01`–`10` showed the same content, with very small differences in how lines and text are drawn. The notebook ran from top to bottom in a new kernel with no errors |
 
 Only the direct dependencies are pinned. Indirect ones (for example SciPy, joblib and threadpoolctl) may resolve to
 newer versions in a later installation. Other Python versions have not been tested with these pinned versions.
@@ -564,7 +564,11 @@ Matplotlib (Hunter, 2007) and seaborn (Waskom, 2021). The Random Forest follows 
   code (reproducibility, comparison of results before and after simplifying the code); running the final
   evaluation; drafting the explanations and the conclusion in the notebook; reviewing and correcting the code and the text.
 - **What (ChatGPT):** the reproduction check on Linux described in *Reproducing the results*.
-  *[The student adds any other use of ChatGPT in this project.]*
 - **Where:** every script starts with a comment saying that parts of it were drafted with Claude; in the notebook this is
   stated in Section 1.3.
-- **Why and how the output was checked:** *[to be completed by the student]*
+- **Why:** I could not yet fully understand how to write all the data processing code in this project, so I used AI
+  to help me finish it and to avoid errors.
+- **How it was checked:** Claude helped me with the code, including the EDA code in 02_eda.py (summary statistics and
+  charts). I read each script carefully and checked each input, output, table and chart, to make sure the results
+  were correct.
+- **Statement:** I confirm that this is my own work.
